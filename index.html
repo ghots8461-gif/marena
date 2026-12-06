@@ -15,13 +15,14 @@
         }
 
         body {
-            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #31103f 100%);
+            /* خلفية أفتح وأكثر إشراقاً وبهجة */
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #a1c4fd 100%);
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             overflow-x: hidden;
-            color: #fff;
+            color: #333;
             padding: 20px;
         }
 
@@ -39,33 +40,26 @@
             position: absolute;
             background: #ffffff;
             border-radius: 50%;
+            box-shadow: 0 0 8px #ff758c;
             animation: twinkle var(--duration) infinite ease-in-out;
         }
 
         @keyframes twinkle {
-
-            0%,
-            100% {
-                opacity: 0.2;
-                transform: scale(0.8);
-            }
-
-            50% {
-                opacity: 1;
-                transform: scale(1.2);
-            }
+            0%, 100% { opacity: 0.3; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.3); }
         }
 
         .container {
             position: relative;
             z-index: 1;
-            background: rgba(255, 255, 255, 0.08);
+            /* خلفية بيضاء شفافة وناعمة */
+            background: rgba(255, 255, 255, 0.85);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.8);
             padding: 35px 25px;
             border-radius: 30px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 20px 50px rgba(255, 117, 140, 0.25);
             max-width: 480px;
             width: 100%;
             text-align: center;
@@ -93,21 +87,14 @@
         }
 
         @keyframes bounce {
-
-            0%,
-            100% {
-                transform: translateY(0);
-            }
-
-            50% {
-                transform: translateY(-20px);
-            }
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
         }
 
         .intro-text {
             margin-top: 25px;
             font-size: 1.25rem;
-            color: #f1f5f9;
+            color: #d63384;
             font-weight: 700;
         }
 
@@ -124,7 +111,7 @@
 
         h1 {
             font-size: 2rem;
-            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 12px;
@@ -133,18 +120,17 @@
 
         .subtitle {
             font-size: 1.05rem;
-            color: #cbd5e1;
+            color: #555;
             line-height: 1.7;
             margin-bottom: 20px;
         }
 
-        /* تصميم التورتة الاحترافي الجديد */
         .cake-card {
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(255, 240, 245, 0.6);
             border-radius: 20px;
             padding: 20px;
             margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 182, 193, 0.4);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -158,7 +144,6 @@
             cursor: pointer;
         }
 
-        /* الشموع */
         .candles {
             position: absolute;
             top: -15px;
@@ -201,16 +186,10 @@
         }
 
         @keyframes flicker {
-            0% {
-                transform: translateX(-50%) scale(1) rotate(-3deg);
-            }
-
-            100% {
-                transform: translateX(-50%) scale(1.15) rotate(3deg);
-            }
+            0% { transform: translateX(-50%) scale(1) rotate(-3deg); }
+            100% { transform: translateX(-50%) scale(1.15) rotate(3deg); }
         }
 
-        /* طبقات التورتة */
         .cake-layer {
             position: absolute;
             width: 100%;
@@ -221,7 +200,7 @@
             bottom: 55px;
             height: 45px;
             background: linear-gradient(135deg, #ff758c, #ff7eb3);
-            box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.1);
+            box-shadow: inset 0 -5px 0 rgba(0,0,0,0.1);
         }
 
         .cake-bottom-layer {
@@ -229,9 +208,9 @@
             height: 50px;
             width: 90%;
             left: 5%;
-            background: linear-gradient(135deg, #6b21a8, #9333ea);
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
             border-radius: 10px 10px 15px 15px;
-            box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.2);
+            box-shadow: inset 0 -5px 0 rgba(0,0,0,0.1);
         }
 
         .plate {
@@ -239,9 +218,9 @@
             bottom: 0;
             width: 100%;
             height: 10px;
-            background: #e2e8f0;
+            background: #fff;
             border-radius: 10px;
-            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
         }
 
         .action-btn {
@@ -271,19 +250,21 @@
         }
 
         .extra-btn {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: #fff;
+            border: 1px solid #ffb6c1;
             border-radius: 12px;
             padding: 10px 5px;
             cursor: pointer;
-            color: #fff;
+            color: #d63384;
             font-size: 0.85rem;
-            font-weight: 600;
+            font-weight: 700;
             transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
         }
 
         .extra-btn:hover {
-            background: rgba(255, 255, 255, 0.2);
+            background: #ff758c;
+            color: #fff;
             border-color: #ff758c;
             transform: translateY(-2px);
         }
@@ -295,7 +276,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.7);
+            background: rgba(0, 0, 0, 0.4);
             backdrop-filter: blur(5px);
             z-index: 100;
             justify-content: center;
@@ -304,37 +285,30 @@
         }
 
         .modal-content {
-            background: #1e1b4b;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: #fff;
+            border: 1px solid #ffb6c1;
             padding: 25px;
             border-radius: 20px;
             max-width: 350px;
             width: 100%;
             text-align: center;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
             animation: popIn 0.3s ease;
         }
 
         @keyframes popIn {
-            from {
-                transform: scale(0.8);
-                opacity: 0;
-            }
-
-            to {
-                transform: scale(1);
-                opacity: 1;
-            }
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
         }
 
         .modal-content h3 {
-            color: #ff758c;
+            color: #ff416c;
             margin-bottom: 12px;
             font-size: 1.3rem;
         }
 
         .modal-content p {
-            color: #e2e8f0;
+            color: #444;
             font-size: 1rem;
             line-height: 1.6;
             margin-bottom: 20px;
@@ -354,10 +328,10 @@
             position: fixed;
             top: 20px;
             left: 20px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid #ffb6c1;
             backdrop-filter: blur(10px);
-            color: white;
+            color: #d63384;
             padding: 8px 14px;
             border-radius: 50px;
             cursor: pointer;
@@ -366,6 +340,7 @@
             display: none;
             align-items: center;
             gap: 6px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
     </style>
 </head>
@@ -396,40 +371,24 @@
                 <!-- التورتة المرسومة -->
                 <div class="cake-container" onclick="blowCandles()">
                     <div class="candles" id="candlesBox">
-                        <div class="candle">
-                            <div class="flame" id="flame1"></div>
-                            <div class="smoke" id="smoke1">💨</div>
-                        </div>
-                        <div class="candle">
-                            <div class="flame" id="flame2"></div>
-                            <div class="smoke" id="smoke2">💨</div>
-                        </div>
-                        <div class="candle">
-                            <div class="flame" id="flame3"></div>
-                            <div class="smoke" id="smoke3">💨</div>
-                        </div>
+                        <div class="candle"><div class="flame" id="flame1"></div><div class="smoke" id="smoke1">💨</div></div>
+                        <div class="candle"><div class="flame" id="flame2"></div><div class="smoke" id="smoke2">💨</div></div>
+                        <div class="candle"><div class="flame" id="flame3"></div><div class="smoke" id="smoke3">💨</div></div>
                     </div>
                     <div class="cake-layer cake-top-layer"></div>
                     <div class="cake-layer cake-bottom-layer"></div>
                     <div class="plate"></div>
                 </div>
 
-                <p id="cakeInstruction" style="font-size: 0.9rem; color: #cbd5e1; margin-bottom: 8px;">اضغطي على التورتة
-                    عشان تطفي الشمع!</p>
+                <p id="cakeInstruction" style="font-size: 0.9rem; color: #666; margin-bottom: 8px;">اضغطي على التورتة عشان تطفي الشمع!</p>
                 <button class="action-btn" id="wishBtn" onclick="blowCandles()">طفي الشمع 🕯️💨</button>
             </div>
 
-            <p style="font-size: 0.9rem; color: #94a3b8; margin-bottom: 5px;">هدايا إضافية لعيون مارينا:</p>
+            <p style="font-size: 0.9rem; color: #777; margin-bottom: 5px;">هدايا إضافية لعيون مارينا:</p>
             <div class="extra-buttons">
-                <button class="extra-btn"
-                    onclick="showModal('💌 رسالة السر', 'أنتِ مش بس صاحبة، أنتِ أخت حقيقية وسند في كل وقت. شكراً لكل ضحكة شاركناها وكل موقف عدى بسلام بوجودك!')">💌
-                    رسالة السر</button>
-                <button class="extra-btn"
-                    onclick="showModal('✨ ذكرياتنا', 'أحلى الأيام هي اللي بنكون فيها مع بعض، وبندعي ربنا دايماً إن الأيام الجاية تكون مليانة نجاح وفرح ليكي!')">✨
-                    ذكرياتنا</button>
-                <button class="extra-btn"
-                    onclick="showModal('🌟 أمنية اليوم', 'أمنيتي لكي السنة دي: أن كل أحلامك الكبيرة تتحقق، وتفضلي دايماً منورة حياة كل اللي حواليكي!')">🌟
-                    أمنية اليوم</button>
+                <button class="extra-btn" onclick="showModal('💌 رسالة السر', 'أنتِ مش بس صاحبة، أنتِ أخت حقيقية وسند في كل وقت. شكراً لكل ضحكة شاركناها وكل موقف عدى بسلام بوجودك!')">💌 رسالة السر</button>
+                <button class="extra-btn" onclick="showModal('✨ ذكرياتنا', 'أحلى الأيام هي اللي بنكون فيها مع بعض، وبندعي ربنا دايماً إن الأيام الجاية تكون مليانة نجاح وفرح ليكي!')">✨ ذكرياتنا</button>
+                <button class="extra-btn" onclick="showModal('🌟 أمنية اليوم', 'أمنيتي لكي السنة دي: أن كل أحلامك الكبيرة تتحقق، وتفضلي دايماً منورة حياة كل اللي حواليكي!')">🌟 أمنية اليوم</button>
             </div>
         </div>
     </div>
@@ -445,12 +404,11 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <script>
-        // النجوم
         const starsContainer = document.getElementById('starsContainer');
-        for (let i = 0; i < 50; i++) {
+        for (let i = 0; i < 40; i++) {
             const star = document.createElement('div');
             star.classList.add('star');
-            const size = Math.random() * 3 + 1 + 'px';
+            const size = Math.random() * 4 + 2 + 'px';
             star.style.width = size;
             star.style.height = size;
             star.style.top = Math.random() * 100 + '%';
@@ -459,7 +417,6 @@
             starsContainer.appendChild(star);
         }
 
-        // الموسيقى
         let audioCtx = null;
         let isPlaying = false;
         let synthInterval = null;
@@ -471,7 +428,7 @@
             if (audioCtx.state === 'suspended') {
                 audioCtx.resume();
             }
-
+            
             isPlaying = true;
             document.getElementById('audioBtn').style.display = 'flex';
 
@@ -527,7 +484,6 @@
             playBirthdaySong();
         }
 
-        // إطفاء الشمع التفاعلي بالتصميم الجديد
         let candlesBlown = false;
         function blowCandles() {
             const flame1 = document.getElementById('flame1');
@@ -540,7 +496,6 @@
             const wishBtn = document.getElementById('wishBtn');
 
             if (!candlesBlown) {
-                // إطفاء الشمع وإظهار الدخان
                 flame1.style.display = 'none';
                 flame2.style.display = 'none';
                 flame3.style.display = 'none';
@@ -553,7 +508,6 @@
                 candlesBlown = true;
                 fireConfetti();
             } else {
-                // إعادة إشعال الشمع
                 flame1.style.display = 'block';
                 flame2.style.display = 'block';
                 flame3.style.display = 'block';
